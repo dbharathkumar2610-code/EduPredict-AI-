@@ -1,0 +1,93 @@
+{
+  "algorithm": "Random Forest (300 trees)",
+  "samples": 4000,
+  "train_size": 3200,
+  "test_size": 800,
+  "accuracy": 0.7738,
+  "f1_macro": 0.7716,
+  "cv_mean": 0.794,
+  "cv_std": 0.0129,
+  "feature_importance": {
+    "marks": 0.4991,
+    "attendance": 0.1581,
+    "assignment": 0.2049,
+    "study_hours": 0.1379
+  },
+  "class_distribution": {
+    "Average": 1524,
+    "At Risk": 1080,
+    "Good": 960,
+    "Excellent": 436
+  },
+  "labels": [
+    "At Risk",
+    "Average",
+    "Good",
+    "Excellent"
+  ],
+  "confusion_matrix": [
+    [
+      182,
+      34,
+      0,
+      0
+    ],
+    [
+      27,
+      233,
+      45,
+      0
+    ],
+    [
+      0,
+      34,
+      137,
+      21
+    ],
+    [
+      0,
+      0,
+      20,
+      67
+    ]
+  ],
+  "report": {
+    "At Risk": {
+      "precision": 0.8708133971291866,
+      "recall": 0.8425925925925926,
+      "f1-score": 0.8564705882352941,
+      "support": 216.0
+    },
+    "Average": {
+      "precision": 0.7740863787375415,
+      "recall": 0.7639344262295082,
+      "f1-score": 0.768976897689769,
+      "support": 305.0
+    },
+    "Excellent": {
+      "precision": 0.7613636363636364,
+      "recall": 0.7701149425287356,
+      "f1-score": 0.7657142857142857,
+      "support": 87.0
+    },
+    "Good": {
+      "precision": 0.6782178217821783,
+      "recall": 0.7135416666666666,
+      "f1-score": 0.6954314720812182,
+      "support": 192.0
+    },
+    "accuracy": 0.77375,
+    "macro avg": {
+      "precision": 0.7711203085031357,
+      "recall": 0.7725459070043758,
+      "f1-score": 0.7716483109301417,
+      "support": 800.0
+    },
+    "weighted avg": {
+      "precision": 0.7758106218008364,
+      "recall": 0.77375,
+      "f1-score": 0.7745944829386748,
+      "support": 800.0
+    }
+  }
+}

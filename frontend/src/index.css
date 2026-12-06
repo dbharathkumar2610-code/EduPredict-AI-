@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0; color: #e6e8ff; font-family: "Plus Jakarta Sans", sans-serif;
+  background: radial-gradient(900px 600px at 85% -10%, rgba(124,58,237,.35), transparent 60%),
+              radial-gradient(700px 500px at -5% 105%, rgba(56,189,248,.16), transparent 60%), #080b1f;
+  background-attachment: fixed; min-height: 100vh;
+}
+h1, h2, h3 { font-family: "Sora", sans-serif; letter-spacing: -0.02em; }
+.glass { background: rgba(255,255,255,.045); border: 1px solid rgba(255,255,255,.09); backdrop-filter: blur(18px); border-radius: 20px; }
+.field { width: 100%; background: rgba(8,11,31,.6); border: 1px solid rgba(255,255,255,.12); border-radius: 12px; padding: .65rem .85rem; outline: none; transition: border-color .2s, box-shadow .2s; }
+.field:focus { border-color: #a78bfa; box-shadow: 0 0 0 3px rgba(167,139,250,.25); }
+.btn { display: inline-flex; align-items: center; gap: .5rem; padding: .65rem 1.1rem; border-radius: 12px; font-weight: 600; transition: transform .15s, background .2s, box-shadow .2s; cursor: pointer; }
+.btn:active { transform: scale(.97); }
+.btn-primary { background: linear-gradient(135deg, #7c3aed, #4f46e5); box-shadow: 0 8px 24px -8px rgba(124,58,237,.7); }
+.btn-primary:hover { box-shadow: 0 10px 30px -6px rgba(124,58,237,.9); }
+.btn-ghost { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); }
+.btn-ghost:hover { background: rgba(255,255,255,.12); }
+.btn:disabled { opacity: .5; cursor: not-allowed; }
+.btn:focus-visible, .field:focus-visible, button:focus-visible { outline: 2px solid #a78bfa; outline-offset: 2px; }
+.skeleton { background: linear-gradient(90deg, rgba(255,255,255,.04), rgba(255,255,255,.12), rgba(255,255,255,.04)); background-size: 200% 100%; animation: sh 1.4s infinite; border-radius: 12px; }
+@keyframes sh { to { background-position: -200% 0; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+input[type=range] { accent-color: #8b5cf6; width: 100%; }
+::-webkit-scrollbar { width: 8px; height: 8px; } ::-webkit-scrollbar-thumb { background: rgba(255,255,255,.15); border-radius: 8px; }
