@@ -1,5 +1,13 @@
 export default {
   content: ["./index.html", "./src/**/*.{js,jsx}"],
-  theme: { extend: { fontFamily: { display: ["Sora", "sans-serif"], sans: ["Plus Jakarta Sans", "sans-serif"] } } },
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ["Bricolage Grotesque", "sans-serif"],
+        sans: ["DM Sans", "sans-serif"],
+        mono: ["JetBrains Mono", "monospace"],
+      },
+    },
+  },
   plugins: [],
 };
