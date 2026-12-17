@@ -28,8 +28,22 @@ const ROUTES = [
   { key: "model", path: "/model", label: "Model Lab", icon: Cpu },
 ];
 
+const BASE_PATH = (import.meta.env.BASE_URL || "/").replace(/\/+$/, "");
+
+function stripBase(pathname) {
+  let p = pathname;
+  if (BASE_PATH && p.toLowerCase().startsWith(BASE_PATH.toLowerCase())) {
+    p = p.slice(BASE_PATH.length) || "/";
+  }
+  return p.toLowerCase().replace(/\/+$/, "") || "/";
+}
+
+function withBase(routePath) {
+  return routePath === "/" ? `${BASE_PATH}/` : `${BASE_PATH}${routePath}`;
+}
+
 function pageFromLocation() {
-  const path = window.location.pathname.toLowerCase().replace(/\/+$/, "") || "/";
+  const path = stripBase(window.location.pathname);
   if (path === "/predict" || path === "/simulator") return "simulator";
   const match = ROUTES.find((r) => r.path === path);
   return match ? match.key : "dashboard";
@@ -93,8 +107,9 @@ export default function App() {
     if (opts.student) setSimTarget(opts.student);
     setPage(route.key);
     setMenuOpen(false);
-    if (window.location.pathname !== route.path) {
-      window.history.pushState({}, "", route.path);
+    const targetUrl = withBase(route.path);
+    if (window.location.pathname !== targetUrl) {
+      window.history.pushState({}, "", targetUrl);
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, []);

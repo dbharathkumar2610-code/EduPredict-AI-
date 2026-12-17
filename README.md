@@ -2,6 +2,9 @@
 
 > Formerly **EduPredict AI**, redesigned with an **Editorial Daylight + Dark Mode** interface, a live **What-If Intervention Simulator**, **Shortest-Path Goal Seek**, **Bulk CSV Import/Export**, **Printable Report Cards**, and **Mentor Intervention Tracking**.
 
+- **GitHub Pages App**: `https://dbharathkumar2610-code.github.io/EduPredict-AI-/` *(requires GitHub Repo **Settings → Pages → Source: GitHub Actions**)*
+- **Vercel Deployment**: Connect this repo with **Root Directory** set to `frontend` (includes [vercel.json](frontend/vercel.json) SPA rewrites).
+
 ## What Changed & Next-Step Capabilities
 
 - **New Identity & Editorial UI**: Replaced the dark-violet sidebar layout with **ScholarPulse AI**, featuring an Editorial Daylight default theme (warm alabaster canvas, slate ink, deep teal accents), an instant Dark Mode toggle, `Bricolage Grotesque` + `DM Sans` + `JetBrains Mono` typography, and URL-synced top navigation (`/`, `/students`, `/simulator`, `/support`, `/model`) backed by `frontend/vercel.json`.
